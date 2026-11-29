@@ -68,9 +68,19 @@ ALL baselines fail the dev gate. Bar to beat = $0.
 | h20 +14.89 (TP exit). Entry 10:25 @ ~$58,431, TP exit ~18:29 @ ~$60,843. |
 
 ## Submit (to fill)
-- Submission ID: —
-- Commit: —
-- Bundle: —
-- Check: —
-- Status: —
-- Drive backup: —
+- Bundle v1 (builder, 30 Nov ~07:08 WITA): bundle-v1.tar.gz 285.647 B,
+  sha256 be4fd749d704c6145f833ff7c65df27dc4231f8105dff6a0c884ad2d5ce1a479,
+  session b0d47bc3-248d-4d08-9496-7df355abe0c1 (59 turns), prompt-file = Septian
+  verbatim "2 program baru gas", origin other.
+- Check v1 (30 Nov ~07:09 WITA): **14 passed, 1 failed, 4 skipped, 5 at submission**.
+  ONLY failure = thinking_priced (0 usage rows — subagent rows flush when the run
+  ends). thinking_reproduces 99.0% (200/202, main.ts 100 authored lines),
+  thinking_revised PASS, thinking_in_window PASS, transcripts_run_record PASS.
+  Kit note: level 72 vs site 74 (informational; bundle_sha256 matches API live).
+- NOT SUBMITTED by builder — coordinator re-bundles from final HEAD with
+  --muse-usage (builder agent_id b0d47bc3-248d-4d08-9496-7df355abe0c1) + re-check
+  15/0, then submits with --keypair (escrowed). Claim code + submission ID
+  backup happens at that submit.
+- Submission ID: — (pending coordinator submit)
+- Commit: e572ae187c209d0145c9162a98dd0d11c8936124 (+ trial-log update commit below)
+- Drive backup (builder, pre-submit): bundle v1 + trial-log — see report.
