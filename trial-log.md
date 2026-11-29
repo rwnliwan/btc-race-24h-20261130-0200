@@ -57,10 +57,15 @@ ALL baselines fail the dev gate. Bar to beat = $0.
 - No momentum leg: combined dip+momentum sim +$14.34 (momentum churns h13-h17). Dropped.
 - Oracle bound: best single swing +4.42% raw ≈ +$41 net; our +$32-33 captures ~80% of it.
 
-## Official grade-local (to fill after build)
+## Official grade-local (30 Nov ~07:40 WITA, kit fresh, --driver process, HEAD 5a2c10d7)
 | version | dev PnL | trades | maxDD | PnL@2x | l1 reproduced | action_log |
 |---|---|---|---|---|---|---|
-| (pending) | | | | | | |
+| v1 — dip150 rec10 W240 TP350 trail150 stop200 no-late-60 | +$32.167726 | 2 | 0.9697% | +$32.17 (sim 2x-fees) | true | 3e0087d4… |
+| result_sha256 acade993…; fees $0.81; return +3.22%; rejected 0; valid true. |
+| Sim predicted +$32.17 exactly — the offline sim is calibrated to the cent. |
+| Per-block $: h10 -0.96, h11 -5.43, h12 -2.62 (dip entry rides down first), |
+| h13 +11.01, h14 -3.63, h15 +11.48, h16 +9.05, h17 -0.34, h18 +0.78, h19 -2.05, |
+| h20 +14.89 (TP exit). Entry 10:25 @ ~$58,431, TP exit ~18:29 @ ~$60,843. |
 
 ## Submit (to fill)
 - Submission ID: —
