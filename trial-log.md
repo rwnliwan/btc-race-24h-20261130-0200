@@ -83,4 +83,7 @@ ALL baselines fail the dev gate. Bar to beat = $0.
   backup happens at that submit.
 - Submission ID: — (pending coordinator submit)
 - Commit: e572ae187c209d0145c9162a98dd0d11c8936124 (+ trial-log update commit below)
-- Drive backup (builder, pre-submit): bundle v1 + trial-log — see report.
+- Drive backup (builder, pre-submit, md5-verified 2/2, folder seven-new-2026-11-29
+  1IHCcPjtV5_LiZ3gp46imC18LxKwxbIEE): bundle v1 id 1vL152rI9_439J7DuVtUpsD2u6ZoAFQ-o
+  md5 29e54feb31629db77cfbf7b61ebdce2a; trial-log id 1xTh4fP9m_LjOEp5e_aI4fpglAzwhlq4o
+  md5 9ba08ebb104874d8966a1e09d4aa6954.
