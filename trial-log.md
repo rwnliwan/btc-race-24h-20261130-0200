@@ -82,7 +82,8 @@ ALL baselines fail the dev gate. Bar to beat = $0.
   15/0, then submits with --keypair (escrowed). Claim code + submission ID
   backup happens at that submit.
 - Submission ID: — (pending coordinator submit)
-- Commit: e572ae187c209d0145c9162a98dd0d11c8936124 (+ trial-log update commit below)
+- Commit FINAL: 447d230787ac8019d6032d2eb9de37fac564de8a (= ls-remote, tree clean)
+  — coordinator re-bundles from THIS commit.
 - Drive backup (builder, pre-submit, md5-verified 2/2, folder seven-new-2026-11-29
   1IHCcPjtV5_LiZ3gp46imC18LxKwxbIEE): bundle v1 id 1vL152rI9_439J7DuVtUpsD2u6ZoAFQ-o
   md5 29e54feb31629db77cfbf7b61ebdce2a; trial-log id 1xTh4fP9m_LjOEp5e_aI4fpglAzwhlq4o
